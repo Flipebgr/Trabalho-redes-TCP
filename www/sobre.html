@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sobre o Projeto</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Sobre o Projeto</h1>
+    <p>Este servidor web foi desenvolvido utilizando a <strong>API de Sockets do Java</strong>
+       como parte da 2ª Atividade prática da disciplina de Redes de Computadores 2.</p>
+
+    <h2>Objetivo</h2>
+    <p>Demonstrar, na prática, o funcionamento do protocolo TCP como serviço orientado
+       à conexão, implementando um servidor web capaz de:</p>
+    <ul>
+      <li>Aceitar múltiplas requisições HTTP sequencialmente;</li>
+      <li>Servir arquivos estáticos (HTML, CSS);</li>
+      <li>Gerar respostas dinâmicas (hora atual e estatísticas);</li>
+      <li>Tratar erros com código 404;</li>
+      <li>Exibir log detalhado de cada requisição.</li>
+    </ul>
+
+    <h2>Como funciona o TCP aqui?</h2>
+    <p>O servidor abre um <code>ServerSocket</code> na porta 8080 e fica em
+       <em>escuta</em>. A cada nova conexão TCP aceita (<code>accept()</code>),
+       lê a requisição HTTP, processa e envia a resposta — tudo usando streams
+       de entrada e saída do socket.</p>
+
+    <a href="/">← Voltar para a página inicial</a>
+  </div>
+</body>
+</html>
